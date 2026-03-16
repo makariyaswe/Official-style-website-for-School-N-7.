@@ -1,1 +1,15 @@
-
+<!DOCTYPE html>
+  <html lang="ka">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width,initail-scale="1,0">
+      <title>School-7-website</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+   <body>
+      <a href="#">Klasslar</a>
+      <a href="#">Muģalimler</a>
+      <a href="#">Panler</a>
+      <a href="#">Biz haqqimizda</a>
+   </body>
+</html>
